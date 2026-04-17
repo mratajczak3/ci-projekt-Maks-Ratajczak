@@ -1,4 +1,5 @@
 #Logika biznesowa
+
 def na_wielkie(tekst):
     return tekst.upper()
 

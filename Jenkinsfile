@@ -19,7 +19,7 @@ pipeline {
 		stage('Build') {
 			steps {
                 // Budowanie obrazu Dockera
-                docker.build('my-python-app:latest', '.')
+                docker build -t test/dimg
 			}
 		}
         stage('Deploy') {
